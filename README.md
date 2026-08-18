@@ -1,3 +1,5 @@
+
+
 # RootCause 🧭
 
 [![Go](https://img.shields.io/badge/go-1.23%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/)
@@ -263,7 +265,7 @@ For the matching slash-command directories per agent, see the unified table earl
 | Cost and Scaling | `k8s-cost`, `k8s-autoscaling` |
 | Storage | `k8s-storage` |
 | Browser Automation | `k8s-browser` |
-| Cloud Observability | `k8s-gcp` |
+| Cloud Observability | `k8s-observability` |
 
 
 Supported agents include Claude, Cursor, Codex, Gemini CLI, GitHub Copilot, Goose, Windsurf, Roo, Amp, and more.
